@@ -1,0 +1,10 @@
+# Compiled outputs — rebuilt from source, don't version them
+Snappy
+Snappy.app/
+WindowSnap
+WindowSnap.app/
+BatteryMenuBar
+BatteryMenuBar.app/
+
+# macOS noise
+.DS_Store
